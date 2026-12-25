@@ -46,6 +46,11 @@ Decided by the operator on 2026-11-23; the code is in PR #198.
 - **Lab checks K5, K7, L1 and L7 remain** ([lab checklist](../lab-checklist.md)). The operator
   said on 2026-11-23 that they have not been run yet, so #142 stays open.
 
+**Superseded 2026-12-25 for the two cosmetic items** by
+[the #142 closeout page](review-fixes-142-closeout-2026-12-25.md): both landed at `52bccb9`
+on `ticket-142-hardening-cleanup` (PR #201, into `main`). Lab checks K5, K7, L1 and L7 were
+still outstanding on 2026-12-25, so #142 remains open.
+
 ## Gate at PR #198
 
 `uv run --locked python scripts/check.py` on `ticket-165-software-eox-match@4bc30ba`:
